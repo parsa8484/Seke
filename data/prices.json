@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02T08:51:25.753198+03:30",
+  "updated_at": "2027-01-02T16:44:33.107574+03:30",
   "coins": {
-    "emami": 256680.0,
-    "nim": 132530.0,
-    "robe": 72830.0
+    "emami": 247640.0,
+    "nim": 127800.0,
+    "robe": 71050.0
   },
   "funds": {
     "kahroba": {
@@ -29,6 +29,6 @@
   },
   "status": {
     "coins": "ok",
-    "funds": "error: خطای اتصال: HTTPSConnectionPool(host='brsapi.ir', port=443): Max retries exceeded with url: /Api/Tsetmc/AllSymbols.php?key=***&type=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='brsapi.ir', port=443) at 0x7f2d2ba36a50>, 'Connection to brsapi.ir timed out. (connect timeout=20)'))"
+    "funds": "error: خطای اتصال: HTTPSConnectionPool(host='brsapi.ir', port=443): Max retries exceeded with url: /Api/Tsetmc/AllSymbols.php?key=***&type=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='brsapi.ir', port=443) at 0x7fb963f07d10>, 'Connection to brsapi.ir timed out. (connect timeout=20)'))"
   }
 }
